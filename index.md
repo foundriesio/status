@@ -5,6 +5,7 @@ on our [Slack channel](https://join.slack.com/t/foundriesio/shared_invite/enQtNT
 ### Planned/Ongoing Events:
 
 ### Past Events:
+ * [2026-12-14 TLS 1.3 migration](maintenance/2026-12-14-tls1.3.md)
  * [2024-08-16 Git server migration](maintenance/2024-08-16-git-mv.md)
  * [2024-08-02 Device Facing DNS updates](maintenance/2024-08-02-dns-change.md)
  * [2024-01-27 source.foundries.io maintenance](maintenance/2024-01-27-source-fio.md)
